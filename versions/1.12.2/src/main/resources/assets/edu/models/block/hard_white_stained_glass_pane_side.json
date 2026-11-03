@@ -1,0 +1,7 @@
+{
+  "parent": "block/pane_side",
+  "textures": {
+    "pane": "edu:block/hard_white_stained_glass",
+    "edge": "minecraft:blocks/glass_pane_top_white"
+  }
+}

@@ -7,8 +7,8 @@
 <p align="center"><b>Minecraft Education's chemistry and classroom features, on Java Edition.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Minecraft-26.1.2%20%7C%2026.3%20%7C%201.21.1-62B47A" alt="Minecraft 26.1.2 | 26.3 | 1.21.1">
-  <img src="https://img.shields.io/badge/Version-2.2.1-8A6FD1" alt="Version 2.2.1">
+  <img src="https://img.shields.io/badge/Minecraft-26.1.2%20%7C%2026.3%20%7C%201.21.1%20%7C%201.12.2-62B47A" alt="Minecraft 26.1.2 | 26.3 | 1.21.1 | 1.12.2">
+  <img src="https://img.shields.io/badge/Version-2.2.2-8A6FD1" alt="Version 2.2.2">
   <img src="https://img.shields.io/badge/Loader-Fabric%20%7C%20NeoForge%20%7C%20Forge-DBD0B4" alt="Fabric | NeoForge | Forge">
   <img src="https://img.shields.io/badge/JEI-optional-4A90D9" alt="JEI optional">
   <img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License">
@@ -18,7 +18,7 @@
 
 The chemistry and classroom content from Minecraft Education is some of the coolest stuff Minecraft has ever had, but it's been stuck on Bedrock, or behind a school login. This mod brings it over to Java on Fabric, NeoForge and Forge, kept as close to the original as possible.
 
-Version **2.2.1** runs on **Minecraft 26.1.2, 26.3 and 1.21.1**, on **Fabric, NeoForge and Forge**: the same mod on every loader.
+Version **2.2.2** runs on **Minecraft 26.1.2, 26.3 and 1.21.1**, on **Fabric, NeoForge and Forge**: the same mod on every loader. There's also a **Forge port for Minecraft 1.12.2**.
 
 ## Features
 
@@ -106,6 +106,7 @@ Only the world's host can use World Builder commands, or owner-level operators o
    | 26.1.2 | `education-edition-<version>+26.1.2-fabric.jar` | `education-edition-<version>+26.1.2-neoforge.jar` | `education-edition-<version>+26.1.2-forge.jar` |
    | 26.3 | `education-edition-<version>+26.3-fabric.jar` | `education-edition-<version>+26.3-neoforge.jar` | `education-edition-<version>+26.3-forge.jar` |
    | 1.21.1 | `education-edition-<version>+1.21.1-fabric.jar` | `education-edition-<version>+1.21.1-neoforge.jar` | `education-edition-<version>+1.21.1-forge.jar` |
+   | 1.12.2 | | | `education-edition-<version>+1.12.2-forge.jar` |
 
    Install only one Education Edition jar. Every jar has JEI support built in: with [JEI](https://modrinth.com/mod/jei) installed, it shows the element, compound and Lab Table recipes, and the medicines in JEI's brewing tab. You don't need JEI to play.
 
@@ -118,6 +119,8 @@ Only the world's host can use World Builder commands, or owner-level operators o
 | Java | 25 | 25 | 21 |
 | JEI | optional | optional | optional (a recent JEI 19 version) |
 
+**Minecraft 1.12.2** runs on **Forge 14.23.5.2847 or newer** with **Java 8**; JEI 4.16 is optional. Items that came to Minecraft after 1.12 are swapped for the nearest 1.12 ones in recipes and the village labs, and 1.12 has no snowy villages, so there's no snowy lab.
+
 On 1.21.1, blocks and mobs added to Minecraft after that version can't be used from Code Builder, because they don't exist there.
 
 ## Building from source
@@ -129,7 +132,7 @@ You need **JDK 25** (Minecraft 26.1 runs on Java 25). Then, from the project fol
 
 The jar ends up in `build/libs` as `education-edition-<version>+26.1.2-fabric.jar`. The mod's version number is set in `gradle.properties`.
 
-The Gradle project builds the Fabric jar for 26.1.2. Every other jar is built from the same code: `src/main` is shared by all three loaders, and `src/fabric`, `src/neoforge` and `src/forge` add each loader's entry points and metadata. The 26.3 and 1.21.1 sources are in `versions/`, laid out the same way. There's no Gradle setup for NeoForge or Forge in this repository yet; see [versions/README.md](versions/README.md).
+The Gradle project builds the Fabric jar for 26.1.2. Every other jar is built from the same code: `src/main` is shared by all three loaders, and `src/fabric`, `src/neoforge` and `src/forge` add each loader's entry points and metadata. The 26.3 and 1.21.1 sources are in `versions/`, laid out the same way, and so is the 1.12.2 Forge port. There's no Gradle setup for NeoForge or Forge in this repository yet; see [versions/README.md](versions/README.md).
 
 ### Project layout
 | Path | What's there |
@@ -147,6 +150,7 @@ The Gradle project builds the Fabric jar for 26.1.2. Every other jar is built fr
 | `src/forge` | Forge's entry points, `mods.toml` and `pack.mcmeta` |
 | `versions/26.3` | The same mod for Minecraft 26.3 |
 | `versions/1.21.1` | The same mod for Minecraft 1.21.1 |
+| `versions/1.12.2` | The Forge port for Minecraft 1.12.2 |
 
 ## License
 The mod's code is licensed under the [MIT License](LICENSE).

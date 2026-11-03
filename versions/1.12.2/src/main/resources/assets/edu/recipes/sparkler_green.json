@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "edu:sparkler",
+  "pattern": [
+    "C",
+    "M",
+    "S"
+  ],
+  "key": {
+    "C": {
+      "item": "edu:tungsten_chloride"
+    },
+    "M": {
+      "item": "edu:element_12"
+    },
+    "S": {
+      "item": "minecraft:stick",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "edu:sparkler_green",
+    "count": 1
+  }
+}

@@ -15,7 +15,7 @@
   "pattern": [
     "GGG",
     "PPP",
-    "S S"
+    " S "
   ],
   "result": {
     "count": 1,

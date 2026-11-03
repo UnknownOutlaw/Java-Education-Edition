@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "edu:item/sparkler_purple"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "edu:lit": 1
+      },
+      "model": "edu:item/sparkler_purple_lit"
+    }
+  ]
+}

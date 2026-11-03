@@ -6,7 +6,7 @@
     "P": "minecraft:paper",
     "F": "minecraft:flint",
     "R": "minecraft:redstone",
-    "C": "minecraft:copper_ingot"
+    "C": "minecraft:gold_ingot"
   },
   "pattern": [
     "WPW",

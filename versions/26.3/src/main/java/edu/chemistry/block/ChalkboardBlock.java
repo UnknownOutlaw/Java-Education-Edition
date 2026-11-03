@@ -150,22 +150,33 @@ public class ChalkboardBlock extends Block implements EntityBlock {
         } else {
             return null;
         }
-        // the whole chalkboard has to fit: it grows to the right and up from where you put it
+        // the whole chalkboard has to fit: it grows up from where you put it, to the right (the slate and poster) or
+        // to both sides (the board, whose bottom-middle cell goes where you put it)
+        state = state.setValue(PART, this.placedPart());
         Level level = context.getLevel();
-        BlockPos origin = context.getClickedPos();
-        for (int part = 1; part < this.size.cells(); part++) {
+        BlockPos origin = this.originOf(context.getClickedPos(), state);
+        for (int part = 0; part < this.size.cells(); part++) {
+            if (part == this.placedPart()) continue;
             BlockPos p = cellPos(origin, right(state), this.size, part);
             if (!level.isInsideBuildHeight(p) || !level.getBlockState(p).canBeReplaced(context)) return null;
         }
         return state;
     }
 
+    /** the cell that goes where you put the chalkboard: the bottom-middle one of the board, the bottom-left of the others */
+    private int placedPart() {
+        return this.size == Size.BOARD ? 1 : 0;
+    }
+
     @Override
     public void setPlacedBy(Level level, BlockPos pos, BlockState state, @Nullable LivingEntity placer, ItemStack stack) {
         super.setPlacedBy(level, pos, state, placer, stack);
-        for (int part = 1; part < this.size.cells(); part++) {
-            level.setBlock(cellPos(pos, right(state), this.size, part), state.setValue(PART, part), Block.UPDATE_ALL);
+        BlockPos origin = this.originOf(pos, state);
+        for (int part = 0; part < this.size.cells(); part++) {
+            if (part == state.getValue(PART)) continue;
+            level.setBlock(cellPos(origin, right(state), this.size, part), state.setValue(PART, part), Block.UPDATE_ALL);
         }
+        pos = origin;
         // one a World Builder puts up stays put: only World Builders can break it
         if (placer instanceof Player player && isWorldBuilder(player) && level.getBlockEntity(pos) instanceof ChalkboardBlockEntity be) {
             be.setBuilderPlaced(true);

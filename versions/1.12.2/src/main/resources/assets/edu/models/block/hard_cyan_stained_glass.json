@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "edu:block/hard_cyan_stained_glass"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "edu:element_constructor"
+    },
+    "facing=east": {
+      "model": "edu:element_constructor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "edu:element_constructor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "edu:element_constructor",
+      "y": 270
+    }
+  }
+}

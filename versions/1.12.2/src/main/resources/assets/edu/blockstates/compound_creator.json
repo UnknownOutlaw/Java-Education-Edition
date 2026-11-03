@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "edu:compound_creator"
+    },
+    "facing=east": {
+      "model": "edu:compound_creator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "edu:compound_creator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "edu:compound_creator",
+      "y": 270
+    }
+  }
+}

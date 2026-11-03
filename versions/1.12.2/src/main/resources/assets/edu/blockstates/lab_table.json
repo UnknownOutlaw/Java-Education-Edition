@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "edu:lab_table"
+    },
+    "facing=east": {
+      "model": "edu:lab_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "edu:lab_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "edu:lab_table",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "M",
+    "T"
+  ],
+  "key": {
+    "M": {
+      "item": "edu:element_12"
+    },
+    "T": {
+      "item": "minecraft:torch",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "edu:underwater_torch",
+    "count": 1
+  }
+}

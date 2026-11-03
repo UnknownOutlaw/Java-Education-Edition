@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "III",
+    "I I"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:glass_bottle",
+      "data": 0
+    },
+    "I": {
+      "item": "minecraft:iron_ingot",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "edu:lab_table",
+    "count": 1
+  }
+}

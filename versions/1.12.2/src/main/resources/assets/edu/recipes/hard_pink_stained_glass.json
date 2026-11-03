@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "edu:hard_stained_glass",
+  "pattern": [
+    "AAA",
+    "GGG",
+    "BBB"
+  ],
+  "key": {
+    "A": {
+      "item": "edu:aluminum_oxide"
+    },
+    "G": {
+      "item": "minecraft:stained_glass",
+      "data": 6
+    },
+    "B": {
+      "item": "edu:boron_trioxide"
+    }
+  },
+  "result": {
+    "item": "edu:hard_pink_stained_glass",
+    "count": 3
+  }
+}

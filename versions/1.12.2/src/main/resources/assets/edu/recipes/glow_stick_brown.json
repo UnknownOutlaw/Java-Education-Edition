@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "edu:glow_stick",
+  "pattern": [
+    "PHP",
+    "PDP",
+    "PLP"
+  ],
+  "key": {
+    "P": {
+      "item": "edu:polyethylene"
+    },
+    "H": {
+      "item": "edu:hydrogen_peroxide"
+    },
+    "D": [
+      {
+        "item": "minecraft:dye",
+        "data": 3
+      },
+      {
+        "item": "minecraft:dye",
+        "data": 3
+      }
+    ],
+    "L": {
+      "item": "edu:luminol"
+    }
+  },
+  "result": {
+    "item": "edu:glow_stick_brown",
+    "count": 1
+  }
+}

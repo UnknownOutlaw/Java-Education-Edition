@@ -1,0 +1,6 @@
+{
+  "parent": "block/pane_noside",
+  "textures": {
+    "pane": "edu:block/hard_brown_stained_glass"
+  }
+}

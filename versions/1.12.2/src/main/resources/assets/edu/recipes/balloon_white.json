@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "edu:balloon",
+  "pattern": [
+    "XDX",
+    "XHX",
+    "XLX"
+  ],
+  "key": {
+    "X": {
+      "item": "edu:latex"
+    },
+    "D": [
+      {
+        "item": "minecraft:dye",
+        "data": 15
+      },
+      {
+        "item": "minecraft:dye",
+        "data": 15
+      }
+    ],
+    "H": {
+      "item": "edu:element_2"
+    },
+    "L": {
+      "item": "minecraft:lead",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "edu:balloon_white",
+    "count": 1
+  }
+}

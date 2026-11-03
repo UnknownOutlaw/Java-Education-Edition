@@ -1,0 +1,178 @@
+{
+  "pools": [
+    {
+      "name": "main",
+      "rolls": {
+        "min": 3,
+        "max": 7
+      },
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:glass_bottle",
+          "weight": 10,
+          "entryName": "glass_bottle",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:element_1",
+          "weight": 8,
+          "entryName": "element_1",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:element_8",
+          "weight": 8,
+          "entryName": "element_8",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:element_6",
+          "weight": 8,
+          "entryName": "element_6",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:element_11",
+          "weight": 5,
+          "entryName": "element_11",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:element_17",
+          "weight": 5,
+          "entryName": "element_17",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:element_2",
+          "weight": 4,
+          "entryName": "element_2",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:salt",
+          "weight": 4,
+          "entryName": "salt",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:bleach",
+          "weight": 2,
+          "entryName": "bleach"
+        },
+        {
+          "type": "item",
+          "name": "edu:glow_stick_lime",
+          "weight": 3,
+          "entryName": "glow_stick_lime"
+        },
+        {
+          "type": "item",
+          "name": "edu:balloon_red",
+          "weight": 2,
+          "entryName": "balloon_red"
+        },
+        {
+          "type": "item",
+          "name": "edu:antidote",
+          "weight": 1,
+          "entryName": "antidote"
+        },
+        {
+          "type": "item",
+          "name": "minecraft:emerald",
+          "weight": 3,
+          "entryName": "emerald",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "edu:guide_book",
+          "weight": 1,
+          "entryName": "guide_book"
+        }
+      ]
+    }
+  ]
+}

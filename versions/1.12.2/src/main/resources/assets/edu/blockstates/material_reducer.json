@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "edu:material_reducer"
+    },
+    "facing=east": {
+      "model": "edu:material_reducer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "edu:material_reducer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "edu:material_reducer",
+      "y": 270
+    }
+  }
+}

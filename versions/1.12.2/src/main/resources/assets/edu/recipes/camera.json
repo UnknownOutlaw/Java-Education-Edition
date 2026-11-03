@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WPW",
+    "FRF",
+    "CCC"
+  ],
+  "key": {
+    "W": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    },
+    "P": {
+      "item": "minecraft:paper",
+      "data": 0
+    },
+    "F": {
+      "item": "minecraft:flint",
+      "data": 0
+    },
+    "R": {
+      "item": "minecraft:redstone",
+      "data": 0
+    },
+    "C": {
+      "item": "minecraft:gold_ingot",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "edu:camera",
+    "count": 1
+  }
+}

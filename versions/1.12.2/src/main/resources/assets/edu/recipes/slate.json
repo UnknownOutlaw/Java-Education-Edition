@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "edu:chalkboard",
+  "pattern": [
+    "GGG",
+    "PPP",
+    " S "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:stained_hardened_clay",
+      "data": 13
+    },
+    "P": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    },
+    "S": {
+      "item": "minecraft:stick",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "edu:slate",
+    "count": 1
+  }
+}

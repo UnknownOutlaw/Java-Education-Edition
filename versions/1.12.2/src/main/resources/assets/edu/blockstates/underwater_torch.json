@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "edu:underwater_torch"
+    },
+    "facing=east": {
+      "model": "edu:underwater_wall_torch"
+    },
+    "facing=north": {
+      "model": "edu:underwater_wall_torch",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "edu:underwater_wall_torch",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "edu:underwater_wall_torch",
+      "y": 180
+    }
+  }
+}

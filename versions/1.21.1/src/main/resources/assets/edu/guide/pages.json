@@ -1856,13 +1856,11 @@
     {
      "id": "minecraft:spruce_planks"
     },
-    {
-     "id": "minecraft:stick"
-    },
     null,
     {
      "id": "minecraft:stick"
-    }
+    },
+    null
    ],
    "outputs": [
     {
@@ -2016,13 +2014,13 @@
      "id": "minecraft:flint"
     },
     {
-     "id": "minecraft:copper_ingot"
+     "id": "minecraft:gold_ingot"
     },
     {
-     "id": "minecraft:copper_ingot"
+     "id": "minecraft:gold_ingot"
     },
     {
-     "id": "minecraft:copper_ingot"
+     "id": "minecraft:gold_ingot"
     }
    ],
    "outputs": [

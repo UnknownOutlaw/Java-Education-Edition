@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "N",
+    "T"
+  ],
+  "key": {
+    "N": {
+      "item": "edu:element_11"
+    },
+    "T": {
+      "item": "minecraft:tnt",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "edu:underwater_tnt",
+    "count": 1
+  }
+}

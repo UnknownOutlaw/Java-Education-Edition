@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "edu:colored_torch_green"
+    },
+    "facing=east": {
+      "model": "edu:colored_wall_torch_green"
+    },
+    "facing=north": {
+      "model": "edu:colored_wall_torch_green",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "edu:colored_wall_torch_green",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "edu:colored_wall_torch_green",
+      "y": 180
+    }
+  }
+}

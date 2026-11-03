@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "edu:chalkboard",
+  "pattern": [
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "edu:slate"
+    }
+  },
+  "result": {
+    "item": "edu:poster",
+    "count": 1
+  }
+}

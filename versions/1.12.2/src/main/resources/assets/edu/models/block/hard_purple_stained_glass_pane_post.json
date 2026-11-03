@@ -1,0 +1,7 @@
+{
+  "parent": "block/pane_post",
+  "textures": {
+    "pane": "edu:block/hard_purple_stained_glass",
+    "edge": "minecraft:blocks/glass_pane_top_purple"
+  }
+}
