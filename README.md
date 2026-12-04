@@ -1,24 +1,14 @@
-<p align="center">
-  <img src="icon.png" alt="Education Edition" width="128">
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/UnknownOutlaw/Java-Education-Edition/main/icon.png" alt="Education Edition" width="128"></p>
 
-<h1 align="center">Education Edition</h1>
+# Education Edition
 
-<p align="center"><b>Minecraft Education's chemistry and classroom features, on Java Edition.</b></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Minecraft-26.1.2%20%7C%2026.3%20%7C%201.21.1%20%7C%201.12.2-62B47A" alt="Minecraft 26.1.2 | 26.3 | 1.21.1 | 1.12.2">
-  <img src="https://img.shields.io/badge/Version-2.2.2-8A6FD1" alt="Version 2.2.2">
-  <img src="https://img.shields.io/badge/Loader-Fabric%20%7C%20NeoForge%20%7C%20Forge-DBD0B4" alt="Fabric | NeoForge | Forge">
-  <img src="https://img.shields.io/badge/JEI-optional-4A90D9" alt="JEI optional">
-  <img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License">
-</p>
-
----
+**Minecraft Education's chemistry and classroom features, on Java Edition.**
 
 The chemistry and classroom content from Minecraft Education is some of the coolest stuff Minecraft has ever had, but it's been stuck on Bedrock, or behind a school login. This mod brings it over to Java on Fabric, NeoForge and Forge, kept as close to the original as possible.
 
 Version **2.2.2** runs on **Minecraft 26.1.2, 26.3 and 1.21.1**, on **Fabric, NeoForge and Forge**: the same mod on every loader. There's also a **Forge port for Minecraft 1.12.2**.
+
+---
 
 ## Features
 
@@ -72,8 +62,10 @@ Control tips can be switched off with the **Control Tips** toggle in **Options â
 ### Chemistry Guide
 Craft the guide book with a **book** and a **glass bottle**. It's an in-game book with every recipe in the mod, with pictures, and explains how the stations, classroom tools, the Agent and Code Builder work. Bookmarks on the side jump to each chapter.
 
+---
+
 ## Turning it on
-Everything in the mod is tied to a world setting, like Bedrock's Education Edition toggle. It's off by default.
+Everything in the mod is tied to a world setting, like Bedrock's Education Edition toggle. **It's off by default.**
 
 - **New worlds:** switch on **Education Edition** in the **Game** tab of the world creation screen.
 - **Existing worlds:** run `/gamerule edu:education_features true`.
@@ -85,7 +77,7 @@ While it's off, the Education Edition creative tab is hidden, labs don't generat
 | --- | --- |
 | `/wb` | Turns World Builder on or off for yourself |
 | `/wb <players>` | Turns it on or off for those players |
-| `/wb <players> true\|false` | Sets it for those players |
+| `/wb <players> true/false` | Sets it for those players |
 
 `/worldbuilder` works the same way. World Builders can build anywhere, edit NPCs and locked chalkboards, and ignore the permission blocks.
 
@@ -97,65 +89,40 @@ Only the world's host can use World Builder commands, or owner-level operators o
 | `edu:education_features` | `false` | Switches all of the mod's content on or off |
 | `edu:immutable_world` | `false` | Only World Builders can build, except above Allow blocks |
 
+---
+
 ## Installation
-1. Install a mod loader for your Minecraft version: [Fabric Loader](https://fabricmc.net/use/) with [Fabric API](https://modrinth.com/mod/fabric-api) in your `mods` folder, [NeoForge](https://neoforged.net/) or [Forge](https://files.minecraftforge.net/).
-2. Download the jar for your Minecraft version and loader from the [releases](../../releases) and put it in your `mods` folder:
+1. Install a mod loader: [Fabric Loader](https://fabricmc.net/use/) with [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api), [NeoForge](https://neoforged.net/) or [Forge](https://files.minecraftforge.net/).
+2. Download the file for your Minecraft version and loader from the **Files** tab and put it in your `mods` folder. Install only one Education Edition jar.
 
-   | Minecraft | Fabric | NeoForge | Forge |
-   | --- | --- | --- | --- |
-   | 26.1.2 | `education-edition-<version>+26.1.2-fabric.jar` | `education-edition-<version>+26.1.2-neoforge.jar` | `education-edition-<version>+26.1.2-forge.jar` |
-   | 26.3 | `education-edition-<version>+26.3-fabric.jar` | `education-edition-<version>+26.3-neoforge.jar` | `education-edition-<version>+26.3-forge.jar` |
-   | 1.21.1 | `education-edition-<version>+1.21.1-fabric.jar` | `education-edition-<version>+1.21.1-neoforge.jar` | `education-edition-<version>+1.21.1-forge.jar` |
-   | 1.12.2 | | | `education-edition-<version>+1.12.2-forge.jar` |
-
-   Install only one Education Edition jar. Every jar has JEI support built in: with [JEI](https://modrinth.com/mod/jei) installed, it shows the element, compound and Lab Table recipes, and the medicines in JEI's brewing tab. You don't need JEI to play.
+[JEI](https://www.curseforge.com/minecraft/mc-mods/jei) is optional. With it installed, JEI shows the element, compound and Lab Table recipes, and the medicines in its brewing tab.
 
 ## Requirements
 | | Minecraft 26.1.2 | Minecraft 26.3 | Minecraft 1.21.1 |
 | --- | --- | --- | --- |
-| Fabric | Fabric Loader 0.19.3 or newer, and Fabric API | Fabric Loader 0.19.3 or newer, and Fabric API | Fabric Loader 0.16.0 or newer, and Fabric API |
-| NeoForge | 26.1.2 or newer | 26.3 or newer | 21.1 or newer |
-| Forge | 64 or newer | 66 or newer | 52 or newer |
+| Fabric | Loader 0.19.3+ and Fabric API | Loader 0.19.3+ and Fabric API | Loader 0.16.0+ and Fabric API |
+| NeoForge | 26.1.2+ | 26.3+ | 21.1+ |
+| Forge | 64+ | 66+ | 52+ |
 | Java | 25 | 25 | 21 |
-| JEI | optional | optional | optional (a recent JEI 19 version) |
+| JEI | optional | optional | optional (a recent JEI 19) |
 
 **Minecraft 1.12.2** runs on **Forge 14.23.5.2847 or newer** with **Java 8**; JEI 4.16 is optional. Items that came to Minecraft after 1.12 are swapped for the nearest 1.12 ones in recipes and the village labs, and 1.12 has no snowy villages, so there's no snowy lab.
 
 On 1.21.1, blocks and mobs added to Minecraft after that version can't be used from Code Builder, because they don't exist there.
 
-## Building from source
-You need **JDK 25** (Minecraft 26.1 runs on Java 25). Then, from the project folder:
+---
 
-```sh
-./gradlew build        # Windows: gradlew.bat build
-```
+## Coming soon
+- **Minecraft 1.20.1:** a port to 1.20.1 is in the works.
+- **Create addon:** an addon that connects Education Edition with Create is in the works.
 
-The jar ends up in `build/libs` as `education-edition-<version>+26.1.2-fabric.jar`. The mod's version number is set in `gradle.properties`.
+Keep an eye on this page for updates.
 
-The Gradle project builds the Fabric jar for 26.1.2. Every other jar is built from the same code: `src/main` is shared by all three loaders, and `src/fabric`, `src/neoforge` and `src/forge` add each loader's entry points and metadata. The 26.3 and 1.21.1 sources are in `versions/`, laid out the same way, and so is the 1.12.2 Forge port. There's no Gradle setup for NeoForge or Forge in this repository yet; see [versions/README.md](versions/README.md).
-
-### Project layout
-| Path | What's there |
-| --- | --- |
-| `src/main/java/edu/chemistry` | The mod's code, shared by every loader: blocks, items, entities, screens and mixins |
-| `src/main/java/edu/chemistry/agent` | The Agent and its `/agent` commands |
-| `src/main/java/edu/chemistry/code` | Code Builder in the world: MakeCode's messages, Bedrock commands and game events |
-| `src/main/java/edu/chemistry/client/code` | Code Builder on your computer: the C key and the local server the MakeCode editor talks to |
-| `src/main/java/edu/chemistry/network` | The mod's packets, handed to each loader's own networking |
-| `src/main/java/edu/chemistry/compat/jei` | The JEI plugin (it only runs when JEI is installed) |
-| `src/main/resources/assets/edu` | Textures, models, sounds, language and the guide book |
-| `src/main/resources/data/edu` | Recipes, loot tables, tags, advancements, villager trades and the village labs |
-| `src/fabric` | Fabric's entry points and its packet mixins |
-| `src/neoforge` | NeoForge's entry points and `neoforge.mods.toml` |
-| `src/forge` | Forge's entry points, `mods.toml` and `pack.mcmeta` |
-| `versions/26.3` | The same mod for Minecraft 26.3 |
-| `versions/1.21.1` | The same mod for Minecraft 1.21.1 |
-| `versions/1.12.2` | The Forge port for Minecraft 1.12.2 |
-
-## License
-The mod's code is licensed under the [MIT License](LICENSE).
-
-This is a fan port and isn't affiliated with Mojang or Microsoft. The original Minecraft textures, sounds and other assets belong to Mojang and aren't covered by the MIT license. Code Builder opens Microsoft's MakeCode for Minecraft website, which isn't part of the mod.
+---
 
 ## Bugs and suggestions
-Found a bug or something that doesn't match Education? Open an [issue](../../issues). The mod is still being worked on.
+Found a bug or something that doesn't match Education? Open an [issue on GitHub](https://github.com/UnknownOutlaw/Java-Education-Edition/issues). The mod is still being worked on.
+
+Source code: [GitHub](https://github.com/UnknownOutlaw/Java-Education-Edition) (MIT License)
+
+*This is a fan port and isn't affiliated with Mojang or Microsoft. The original Minecraft textures, sounds and other assets belong to Mojang and aren't covered by the MIT license. Code Builder opens Microsoft's MakeCode for Minecraft website, which isn't part of the mod.*
