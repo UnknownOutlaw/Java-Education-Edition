@@ -1,0 +1,112 @@
+plugins {
+    id 'net.neoforged.moddev.legacyforge' version "${moddev_version}"
+}
+
+// Forge 47 is Minecraft 1.20.1's Forge. The code is written against Mojang's names; ModDevGradle turns the jar into
+// the SRG names a real 1.20.1 Forge game runs with (reobfJar), mixins included (through the refmap).
+version = "${mod_version}+${minecraft_version}"
+group = maven_group
+
+base {
+    archivesName = archives_base_name
+}
+
+sourceSets {
+    // the screen tour, a small test mod for the screenTour run: never part of the released jar
+    tour {
+        java {
+            srcDirs = ['../tour/java', 'src/tour/java']
+        }
+        compileClasspath += main.compileClasspath + main.output
+        runtimeClasspath += main.runtimeClasspath + main.output
+    }
+    main {
+        java {
+            srcDirs = ['../src/main/java', '../src/forge/java']
+        }
+        resources {
+            srcDirs = ['../src/main/resources', '../src/forge/resources']
+            // Fabric's files
+            exclude 'fabric.mod.json', 'edu.fabric.mixins.json', 'edu.accesswidener'
+        }
+    }
+}
+
+legacyForge {
+    version = "${minecraft_version}-${forge_version}"
+    accessTransformers = files('../src/forge/resources/META-INF/accesstransformer.cfg')
+    validateAccessTransformers = true
+    mods {
+        edu {
+            sourceSet sourceSets.main
+        }
+        edu_tour {
+            sourceSet sourceSets.tour
+        }
+    }
+    runs {
+        client {
+            client()
+            gameDirectory = file('run-client')
+        }
+        // makes a test world, opens each of the mod's screens, saves screenshots and quits
+        screenTour {
+            client()
+            gameDirectory = file('build/screentour')
+            systemProperty 'edu.screentour', 'true'
+        }
+        // a GameTest server: loads a world's data and quits (no EULA needed)
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = file('build/gametest')
+            systemProperty 'forge.enabledGameTestNamespaces', 'edu'
+        }
+    }
+}
+
+mixin {
+    add sourceSets.main, 'edu.refmap.json'
+    config 'edu.mixins.json'
+}
+
+repositories {
+    maven {
+        name = 'BlameJared'
+        url = 'https://maven.blamejared.com/'
+    }
+    maven {
+        name = 'ModMaven'
+        url = 'https://modmaven.dev/'
+    }
+}
+
+dependencies {
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+    compileOnly 'org.jspecify:jspecify:1.0.0'
+    modCompileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    modCompileOnly "mezz.jei:jei-${minecraft_version}-forge-api:${jei_version}"
+}
+
+java {
+    // Minecraft 1.20.1 runs on Java 17
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = 'UTF-8'
+    it.options.release = 17
+    it.options.compilerArgs += ['-Xmaxerrs', '5000']
+}
+
+jar {
+    manifest {
+        attributes 'MixinConfigs': 'edu.mixins.json'
+    }
+}
+
+// the released jar: reobfuscated to SRG names, as education-edition-<version>-forge.jar
+reobfJar {
+    archiveClassifier = 'forge'
+}

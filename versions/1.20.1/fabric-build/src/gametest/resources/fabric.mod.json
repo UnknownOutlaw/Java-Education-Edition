@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "edu_gametest",
+  "version": "1",
+  "name": "Education Edition data check",
+  "environment": "*",
+  "entrypoints": {
+    "client": ["edu.chemistry.gametest.EduScreenTour"],
+    "fabric-gametest": ["edu.chemistry.gametest.EduGameTests", "edu.chemistry.gametest.EduPlayTests"]
+  },
+  "depends": { "edu": "*" }
+}

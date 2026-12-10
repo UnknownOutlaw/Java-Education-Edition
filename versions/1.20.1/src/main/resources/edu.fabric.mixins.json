@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "edu.chemistry.fabric.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ServerPayloadMixin"
+  ],
+  "client": [
+    "ClientPayloadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

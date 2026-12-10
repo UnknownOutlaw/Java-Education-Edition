@@ -1,0 +1,100 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+}
+
+// Minecraft 1.20.1 is obfuscated: the code is written against Mojang's names and Loom remaps the jar to the
+// intermediary names a real 1.20.1 game runs with.
+version = "${mod_version}+${minecraft_version}"
+group = maven_group
+
+base {
+    archivesName = archives_base_name
+}
+
+sourceSets {
+    // a small test mod for the GameTest run: never part of the released jar
+    gametest {
+        java {
+            srcDir '../tour/java'
+        }
+        compileClasspath += main.compileClasspath + main.output
+        runtimeClasspath += main.runtimeClasspath + main.output
+    }
+    main {
+        java {
+            srcDirs = ['../src/main/java', '../src/fabric/java']
+        }
+        resources {
+            srcDirs = ['../src/main/resources']
+        }
+    }
+}
+
+loom {
+    accessWidenerPath = file('../src/main/resources/edu.accesswidener')
+    runs {
+        // a GameTest server: loads a world's data (recipes, loot, tags, village labs) and quits; it needs no EULA
+        gametest {
+            server()
+            name 'GameTest'
+            vmArg '-Dfabric-api.gametest'
+            runDir 'build/gametest'
+            source sourceSets.gametest
+            vmArgs '-Dedu.recipes=135', '-Dedu.advancements=134'
+        }
+        // a client that makes a test world, opens each of the mod's screens and saves screenshots, then quits
+        screenTour {
+            client()
+            name 'Screen tour'
+            vmArg '-Dedu.screentour=true'
+            runDir 'build/screentour'
+            source sourceSets.gametest
+        }
+    }
+}
+
+repositories {
+    maven {
+        name = 'BlameJared'
+        url = 'https://maven.blamejared.com/'
+    }
+    maven {
+        name = 'ModMaven'
+        url = 'https://modmaven.dev/'
+    }
+}
+
+// mod* configurations for the test mod's source set
+loom.createRemapConfigurations(sourceSets.gametest)
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+
+    compileOnly "org.jspecify:jspecify:1.0.0"
+    // only for running the game from here (the mod lists Fabric API as a dependency)
+    modLocalRuntime "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+    modGametestImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+
+    modCompileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    modCompileOnly "mezz.jei:jei-${minecraft_version}-fabric-api:${jei_version}"
+}
+
+java {
+    // Minecraft 1.20.1 runs on Java 17
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = 'UTF-8'
+    it.options.release = 17
+    it.options.compilerArgs += ['-Xmaxerrs', '5000']
+}
+
+
+remapJar {
+    archiveClassifier = 'fabric'
+}

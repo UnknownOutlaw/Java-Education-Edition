@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "edu:cerium_chloride"
+    },
+    "M": {
+      "item": "edu:element_12"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "C",
+    "M",
+    "S"
+  ],
+  "result": {
+    "item": "edu:sparkler_blue"
+  },
+  "group": "edu:sparkler"
+}

@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="edu_tour"
+version="1"
+displayName="Education Edition screen tour"
+description="Opens the mod's screens and saves screenshots (testing only)."

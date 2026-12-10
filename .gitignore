@@ -6,6 +6,9 @@ classes/
 
 # Minecraft runs
 run/
+run-client/
+run-server/
+screentour/
 logs/
 
 # IDEs
