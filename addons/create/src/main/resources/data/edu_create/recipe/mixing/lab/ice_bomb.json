@@ -1,0 +1,23 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "edu:sodium_acetate"
+    },
+    {
+      "item": "edu:sodium_acetate"
+    },
+    {
+      "item": "edu:sodium_acetate"
+    },
+    {
+      "item": "edu:sodium_acetate"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:ice_bomb"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_6",
+      "count": 31
+    },
+    {
+      "id": "edu:element_92",
+      "count": 31
+    },
+    {
+      "id": "edu:element_0",
+      "count": 38
+    }
+  ]
+}

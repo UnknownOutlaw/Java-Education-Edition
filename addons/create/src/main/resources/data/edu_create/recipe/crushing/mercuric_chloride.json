@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "edu:mercuric_chloride"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_80"
+    },
+    {
+      "id": "edu:element_17",
+      "count": 2
+    }
+  ]
+}

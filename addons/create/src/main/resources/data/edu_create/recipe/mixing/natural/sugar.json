@@ -1,0 +1,82 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_8"
+    },
+    {
+      "item": "edu:element_8"
+    },
+    {
+      "item": "edu:element_8"
+    },
+    {
+      "item": "edu:element_8"
+    },
+    {
+      "item": "edu:element_8"
+    },
+    {
+      "item": "edu:element_8"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:sugar"
+    }
+  ]
+}

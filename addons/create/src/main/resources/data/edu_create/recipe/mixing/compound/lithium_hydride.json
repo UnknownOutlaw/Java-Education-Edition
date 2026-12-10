@@ -1,0 +1,16 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_3"
+    },
+    {
+      "item": "edu:element_1"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:lithium_hydride"
+    }
+  ]
+}

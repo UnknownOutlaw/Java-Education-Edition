@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_6",
+      "count": 64
+    },
+    {
+      "id": "edu:element_6",
+      "count": 36
+    }
+  ]
+}

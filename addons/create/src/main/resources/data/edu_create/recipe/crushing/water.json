@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "edu:water"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_1",
+      "count": 2
+    },
+    {
+      "id": "edu:element_8"
+    }
+  ]
+}

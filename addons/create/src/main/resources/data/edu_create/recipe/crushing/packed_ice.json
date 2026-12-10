@@ -1,0 +1,23 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:packed_ice"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_1",
+      "count": 64
+    },
+    {
+      "id": "edu:element_1",
+      "count": 3
+    },
+    {
+      "id": "edu:element_8",
+      "count": 33
+    }
+  ]
+}

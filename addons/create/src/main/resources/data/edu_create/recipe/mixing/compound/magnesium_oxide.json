@@ -1,0 +1,16 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_12"
+    },
+    {
+      "item": "edu:element_8"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:magnesium_oxide"
+    }
+  ]
+}

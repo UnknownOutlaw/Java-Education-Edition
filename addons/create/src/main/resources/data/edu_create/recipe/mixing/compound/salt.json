@@ -1,0 +1,16 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_11"
+    },
+    {
+      "item": "edu:element_17"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:salt"
+    }
+  ]
+}

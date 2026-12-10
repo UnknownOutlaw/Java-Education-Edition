@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "edu:magnesium_nitrate"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_12"
+    },
+    {
+      "id": "edu:element_7",
+      "count": 2
+    },
+    {
+      "id": "edu:element_8",
+      "count": 6
+    }
+  ]
+}

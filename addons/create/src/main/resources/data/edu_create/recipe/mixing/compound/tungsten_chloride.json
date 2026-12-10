@@ -1,0 +1,31 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_74"
+    },
+    {
+      "item": "edu:element_17"
+    },
+    {
+      "item": "edu:element_17"
+    },
+    {
+      "item": "edu:element_17"
+    },
+    {
+      "item": "edu:element_17"
+    },
+    {
+      "item": "edu:element_17"
+    },
+    {
+      "item": "edu:element_17"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:tungsten_chloride"
+    }
+  ]
+}

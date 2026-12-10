@@ -1,0 +1,23 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "edu:element_26"
+    },
+    {
+      "item": "edu:water"
+    },
+    {
+      "item": "minecraft:charcoal"
+    },
+    {
+      "item": "edu:salt"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:heat_block"
+    }
+  ]
+}

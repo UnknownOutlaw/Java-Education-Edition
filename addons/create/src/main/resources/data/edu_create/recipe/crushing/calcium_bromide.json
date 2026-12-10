@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "edu:calcium_bromide"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_20"
+    },
+    {
+      "id": "edu:element_35",
+      "count": 2
+    }
+  ]
+}

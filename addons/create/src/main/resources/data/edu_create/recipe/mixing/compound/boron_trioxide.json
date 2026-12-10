@@ -1,0 +1,25 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_5"
+    },
+    {
+      "item": "edu:element_5"
+    },
+    {
+      "item": "edu:element_8"
+    },
+    {
+      "item": "edu:element_8"
+    },
+    {
+      "item": "edu:element_8"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:boron_trioxide"
+    }
+  ]
+}

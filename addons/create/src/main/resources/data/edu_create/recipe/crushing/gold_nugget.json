@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_79",
+      "count": 64
+    },
+    {
+      "id": "edu:element_79",
+      "count": 36
+    }
+  ]
+}

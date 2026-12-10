@@ -1,0 +1,23 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:stone_stairs"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_14",
+      "count": 33
+    },
+    {
+      "id": "edu:element_8",
+      "count": 64
+    },
+    {
+      "id": "edu:element_8",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "edu_create:block/mechanical_compounder"
+    }
+  }
+}

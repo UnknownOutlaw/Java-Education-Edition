@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_20"
+    },
+    {
+      "item": "edu:element_17"
+    },
+    {
+      "item": "edu:element_17"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:calcium_chloride"
+    }
+  ]
+}

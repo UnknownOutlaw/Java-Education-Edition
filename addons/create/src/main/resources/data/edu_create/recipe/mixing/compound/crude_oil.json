@@ -1,0 +1,97 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_6"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    },
+    {
+      "item": "edu:element_1"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:crude_oil"
+    }
+  ]
+}

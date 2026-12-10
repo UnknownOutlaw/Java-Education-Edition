@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "edu:ammonia"
+    },
+    {
+      "item": "edu:element_15"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:super_fertilizer"
+    }
+  ]
+}

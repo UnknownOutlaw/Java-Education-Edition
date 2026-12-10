@@ -1,0 +1,29 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "edu:water"
+    },
+    {
+      "item": "edu:water"
+    },
+    {
+      "item": "edu:water"
+    },
+    {
+      "item": "edu:sodium_hypochlorite"
+    },
+    {
+      "item": "edu:sodium_hypochlorite"
+    },
+    {
+      "item": "edu:sodium_hypochlorite"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:bleach"
+    }
+  ]
+}

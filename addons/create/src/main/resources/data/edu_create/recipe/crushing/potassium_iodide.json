@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "edu:potassium_iodide"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_19"
+    },
+    {
+      "id": "edu:element_53"
+    }
+  ]
+}

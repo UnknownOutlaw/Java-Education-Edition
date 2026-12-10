@@ -1,0 +1,20 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "edu:lye"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_11"
+    },
+    {
+      "id": "edu:element_8"
+    },
+    {
+      "id": "edu:element_1"
+    }
+  ]
+}

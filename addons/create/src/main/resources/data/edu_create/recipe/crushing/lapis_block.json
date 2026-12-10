@@ -1,0 +1,31 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:lapis_block"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "edu:element_11",
+      "count": 13
+    },
+    {
+      "id": "edu:element_16",
+      "count": 8
+    },
+    {
+      "id": "edu:element_13",
+      "count": 13
+    },
+    {
+      "id": "edu:element_8",
+      "count": 53
+    },
+    {
+      "id": "edu:element_14",
+      "count": 13
+    }
+  ]
+}

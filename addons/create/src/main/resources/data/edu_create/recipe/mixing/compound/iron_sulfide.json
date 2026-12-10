@@ -1,0 +1,16 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "edu:element_26"
+    },
+    {
+      "item": "edu:element_16"
+    }
+  ],
+  "results": [
+    {
+      "id": "edu:iron_sulfide"
+    }
+  ]
+}
