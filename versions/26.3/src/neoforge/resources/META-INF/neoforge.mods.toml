@@ -21,7 +21,7 @@ Classroom: chalkboards, NPCs, Allow, Deny and Border blocks, World Builder, the 
 
 Code Builder: press C to code with MakeCode for Minecraft in a web browser.
 
-Turn it on with the Education Edition option when creating a world, or with /gamerule edu:education_features true. The Chemistry Guide book explains it all in game.
+Turn it on with the Education Edition option when creating a world, or with /gamerule edu:education_features true. The Education Edition guide book explains it all in game.
 '''
 
 [[mixins]]

@@ -7,7 +7,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.Level;
 
-/** The Chemistry Guide: a book with every chemistry recipe in it. */
+/** The Education Edition guide book: a book with every chemistry recipe in it. */
 public class GuideBookItem extends Item {
     /** opens the book (set by the client) */
     public static Runnable open = () -> {

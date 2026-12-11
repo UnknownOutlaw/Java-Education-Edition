@@ -9,7 +9,7 @@ import net.minecraft.util.EnumActionResult;
 import net.minecraft.util.EnumHand;
 import net.minecraft.world.World;
 
-/** The Chemistry Guide (opens the book) and the portfolio (opens the book of pictures you've taken). */
+/** The Education Edition guide book (opens the book) and the portfolio (opens the book of pictures you've taken). */
 public class SimpleUseItem extends Item {
     private final boolean guide;
 

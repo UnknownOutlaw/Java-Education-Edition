@@ -46,10 +46,13 @@ public class GlowStickItem extends Item {
         return LitState.isLit(stack) ? 0 : SHAKE_TICKS;
     }
 
-    /** held up and bobbed like eating food */
+    /**
+     * Not the eating action: 1.12's eating plays the eating sound and drops crumbs, and this isn't food. The client draws
+     * it held up and shaken instead (ClientEvents.hand), so only its own sounds play, as on 26.1.2.
+     */
     @Override
     public EnumAction getItemUseAction(ItemStack stack) {
-        return EnumAction.EAT;
+        return EnumAction.NONE;
     }
 
     @Override

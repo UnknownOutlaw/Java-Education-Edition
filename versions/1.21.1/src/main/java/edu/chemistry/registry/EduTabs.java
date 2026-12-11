@@ -83,11 +83,11 @@ public final class EduTabs {
     }
 
     public static void init() {
-        CATEGORIES.add(new Category("education", () -> EduItems.SLATE, () -> list(EduItems.BORDER, EduItems.ALLOW, EduItems.DENY,
+        CATEGORIES.add(new Category("education", () -> EduItems.SLATE, () -> list(EduItems.GUIDE_BOOK, EduItems.BORDER, EduItems.ALLOW, EduItems.DENY,
             EduItems.SLATE, EduItems.POSTER, EduItems.BOARD, EduItems.CAMERA, EduItems.PORTFOLIO, EduItems.NPC_SPAWN_EGG,
             EduItems.AGENT_SPAWN_EGG)));
         CATEGORIES.add(new Category("lab", () -> EduItems.ELEMENT_CONSTRUCTOR, () -> list(EduItems.ELEMENT_CONSTRUCTOR,
-            EduItems.COMPOUND_CREATOR, EduItems.LAB_TABLE, EduItems.MATERIAL_REDUCER, EduItems.GUIDE_BOOK)));
+            EduItems.COMPOUND_CREATOR, EduItems.LAB_TABLE, EduItems.MATERIAL_REDUCER)));
         CATEGORIES.add(new Category("elements", () -> EduItems.ELEMENTS[1], () -> list((Object) EduItems.ELEMENTS)));
         CATEGORIES.add(new Category("compounds", () -> EduItems.compound("water"), EduTabs::compounds));
         CATEGORIES.add(new Category("items", () -> EduItems.BALLOONS.get(DyeColor.RED), EduTabs::products));
@@ -95,7 +95,7 @@ public final class EduTabs {
         CreativeModeTab.Builder builder = fabricBuilder();
         CHEMISTRY = builder
             .title(Component.translatable("itemGroup.edu.chemistry"))
-            .icon(() -> new ItemStack(EduItems.PORTFOLIO))
+            .icon(() -> new ItemStack(EduItems.GUIDE_BOOK))
             .displayItems((parameters, output) -> {
                 // like Bedrock, the tab (and the items in search) only show up in worlds with Education Edition turned on
                 if (!edu.chemistry.EduRules.clientEnabled) return;

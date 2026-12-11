@@ -164,6 +164,34 @@ public class ScreenTour {
         this.steps.add(() -> shot(mc, "npc_edit"));
         this.steps.add(() -> mc.setScreen(new CreativeModeInventoryScreen(mc.player, mc.player.connection.enabledFeatures(), true)));
         this.steps.add(() -> shot(mc, "creative"));
+        // the mod's own tab (only for the tour, which runs in a dev game with Mojang's names)
+        this.steps.add(() -> {
+            try {
+                // Fabric API pages the tabs (1.20.1's Fabric API: fabric_nextPage on the screen): turn to the tab's page first
+                net.minecraft.world.item.CreativeModeTab tab = edu.chemistry.registry.EduTabs.CHEMISTRY;
+                for (java.lang.reflect.Method m : mc.screen.getClass().getMethods()) {
+                    if (m.getName().equals("fabric_nextPage") && m.getParameterCount() == 0) {
+                        for (Class<?> c : tab.getClass().getInterfaces()) {
+                            for (java.lang.reflect.Method pm : c.getMethods()) {
+                                if (pm.getName().equals("getPage") && pm.getParameterCount() == 0) {
+                                    int page = (Integer) pm.invoke(tab);
+                                    for (int k = 0; k < page; k++) m.invoke(mc.screen);
+                                    System.out.println("EDU-TOUR tab is on page " + page);
+                                }
+                            }
+                        }
+                    }
+                }
+                java.lang.reflect.Method select = CreativeModeInventoryScreen.class.getDeclaredMethod("selectTab", net.minecraft.world.item.CreativeModeTab.class);
+                select.setAccessible(true);
+                select.invoke(mc.screen, edu.chemistry.registry.EduTabs.CHEMISTRY);
+                System.out.println("EDU-TOUR tab icon=" + edu.chemistry.registry.EduTabs.CHEMISTRY.getIconItem() + " items=" + edu.chemistry.registry.EduTabs.CHEMISTRY.getDisplayItems().size()
+                    + " first=" + edu.chemistry.registry.EduTabs.CATEGORIES.get(0).items().get().get(0) + " lab=" + edu.chemistry.registry.EduTabs.CATEGORIES.get(1).items().get());
+            } catch (ReflectiveOperationException e) {
+                throw new RuntimeException(e);
+            }
+        });
+        this.steps.add(() -> shot(mc, "creative_edu"));
         this.steps.add(() -> mc.setScreen(null));
         this.steps.add(() -> mc.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(mc.player)));
         this.steps.add(() -> shot(mc, "inventory"));

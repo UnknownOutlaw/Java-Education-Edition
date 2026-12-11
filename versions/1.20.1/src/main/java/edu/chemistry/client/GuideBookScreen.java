@@ -26,7 +26,7 @@ import net.minecraft.world.item.ItemStack;
 import org.jspecify.annotations.Nullable;
 
 /**
- * The Chemistry Guide: an open book with two pages side by side, coloured bookmarks down the side for its chapters,
+ * The Education Edition guide book: an open book with two pages side by side, coloured bookmarks down the side for its chapters,
  * and every recipe drawn with the real items (hover one to see its name). Its pages come from
  * assets/edu/guide/pages.json, generated from the mod's own recipes.
  */
@@ -115,7 +115,7 @@ public class GuideBookScreen extends Screen {
                     shows(o), o.has("section") ? o.get("section").getAsInt() : -1));
             }
         } catch (Exception e) {
-            EduMod.LOG.warn("Couldn't read the Chemistry Guide", e);
+            EduMod.LOG.warn("Couldn't read the Education Edition guide book", e);
         }
     }
 
@@ -389,6 +389,8 @@ public class GuideBookScreen extends Screen {
     /** text drawn bigger, centred on the page */
     private void bigText(@Nullable GuiGraphics g, Font font, Component text, int x0, int y, float scale, int color) {
         if (g == null) return;
+        // a title too wide for the page at this size is drawn smaller, so it stays on the page
+        scale = Math.min(scale, (float) PAGE_W / Math.max(1, font.width(text)));
         g.pose().pushPose();
         g.pose().translate(x0 + PAGE_W / 2.0F - font.width(text) * scale / 2.0F, y, 0.0F);
         g.pose().scale(scale, scale, 1.0F);
@@ -449,7 +451,7 @@ public class GuideBookScreen extends Screen {
             this.bigText(g, font, Component.literal(p.title()).withStyle(ChatFormatting.BOLD), x0, y, 1.5F, TEAL);
             y += 16;
             if (g != null) {
-                Component sub = Component.literal("Education Edition");
+                Component sub = Component.literal("Guide Book");
                 g.drawString(font, sub, x0 + (PAGE_W - font.width(sub)) / 2, y, SOFT, false);
                 g.fill(x0 + 18, y + 13, x0 + PAGE_W - 18, y + 14, TEAL);
             }

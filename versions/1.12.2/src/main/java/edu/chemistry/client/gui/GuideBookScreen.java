@@ -32,7 +32,7 @@ import org.lwjgl.input.Keyboard;
 import org.lwjgl.input.Mouse;
 
 /**
- * The Chemistry Guide: an open book with two pages side by side, coloured bookmarks down the side for its chapters,
+ * The Education Edition guide book: an open book with two pages side by side, coloured bookmarks down the side for its chapters,
  * and every recipe drawn with the real items (hover one to see its name). Its pages come from
  * assets/edu/guide/pages.json, generated from the mod's own recipes.
  */
@@ -163,7 +163,7 @@ public class GuideBookScreen extends GuiScreen {
                 this.pages.add(p);
             }
         } catch (IOException | RuntimeException e) {
-            EduMod.LOG.warn("Couldn't read the Chemistry Guide", e);
+            EduMod.LOG.warn("Couldn't read the Education Edition guide book", e);
         }
     }
 
@@ -454,6 +454,8 @@ public class GuideBookScreen extends GuiScreen {
     /** text drawn bigger, centred on the page */
     private void bigText(boolean draw, String text, int x0, int y, float scale, int color) {
         if (!draw) return;
+        // a title too wide for the page at this size is drawn smaller, so it stays on the page
+        scale = Math.min(scale, (float) PAGE_W / Math.max(1, this.fontRenderer.getStringWidth(text)));
         GlStateManager.pushMatrix();
         GlStateManager.translate(x0 + PAGE_W / 2.0F - this.fontRenderer.getStringWidth(text) * scale / 2.0F, y, 0.0F);
         GlStateManager.scale(scale, scale, 1.0F);
@@ -511,7 +513,7 @@ public class GuideBookScreen extends GuiScreen {
             this.bigText(draw, TextFormatting.BOLD + p.title, x0, y, 1.5F, TEAL);
             y += 16;
             if (draw) {
-                String sub = "Education Edition";
+                String sub = "Guide Book";
                 font.drawString(sub, x0 + (PAGE_W - font.getStringWidth(sub)) / 2, y, SOFT);
                 GuiUtil.fill(x0 + 18, y + 13, x0 + PAGE_W - 18, y + 14, TEAL);
             }
