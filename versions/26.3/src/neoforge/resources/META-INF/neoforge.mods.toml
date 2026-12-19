@@ -5,7 +5,7 @@ issueTrackerURL="https://github.com/UnknownOutlaw/Java-Education-Edition/issues"
 
 [[mods]]
 modId="edu"
-version="2.2.2+26.3"
+version="2.2.3+26.3"
 displayName="Education Edition"
 authors="UnknownOutlaw"
 displayURL="https://github.com/UnknownOutlaw/Java-Education-Edition"
@@ -13,7 +13,7 @@ iconFile="assets/edu/icon.png"
 description='''
 Minecraft Education features for Java Edition.
 
-Runs on Minecraft 26.1.2 (Fabric, NeoForge and Forge), 26.3 (Fabric, NeoForge and Forge) and 1.21.1 (Fabric, NeoForge and Forge). This file is for Minecraft 26.3 with NeoForge.
+Runs on Minecraft 26.1.2 (Fabric, NeoForge and Forge), 26.3 (Fabric, NeoForge and Forge), 1.21.1 (Fabric, NeoForge and Forge), 1.20.1 (Fabric and Forge) and 1.12.2 (Forge). This file is for Minecraft 26.3 with NeoForge.
 
 Chemistry: all 118 elements, compounds, and the Compound Creator, Material Reducer, Element Constructor and Lab Table, plus balloons, glow sticks, sparklers, colored torches, underwater TNT, ice bombs, bleach and medicines.
 

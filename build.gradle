@@ -56,7 +56,8 @@ tasks.withType(JavaCompile).configureEach {
 processResources {
     inputs.property 'version', project.version
     filesMatching('fabric.mod.json') {
-        expand 'version': project.version
+        // keep the \n escapes in the description as they are (plain expand turns them into real line breaks)
+        expand(['version': project.version]) { escapeBackslash = true }
     }
 }
 

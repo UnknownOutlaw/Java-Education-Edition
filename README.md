@@ -6,7 +6,7 @@
 
 The chemistry and classroom content from Minecraft Education is some of the coolest stuff Minecraft has ever had, but it's been stuck on Bedrock, or behind a school login. This mod brings it over to Java on Fabric, NeoForge and Forge, kept as close to the original as possible.
 
-Version **2.2.2** runs on **Minecraft 26.1.2, 26.3 and 1.21.1**, on **Fabric, NeoForge and Forge**: the same mod on every loader. There's also a **Forge port for Minecraft 1.12.2**.
+Version **2.2.3** runs on **Minecraft 26.1.2, 26.3 and 1.21.1** on **Fabric, NeoForge and Forge**, and on **Minecraft 1.20.1** on **Fabric and Forge**: the same mod on every loader. There's also a **Forge port for Minecraft 1.12.2**.
 
 ---
 
@@ -98,22 +98,21 @@ Only the world's host can use World Builder commands, or owner-level operators o
 [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) is optional. With it installed, JEI shows the element, compound and Lab Table recipes, and the medicines in its brewing tab.
 
 ## Requirements
-| | Minecraft 26.1.2 | Minecraft 26.3 | Minecraft 1.21.1 |
-| --- | --- | --- | --- |
-| Fabric | Loader 0.19.3+ and Fabric API | Loader 0.19.3+ and Fabric API | Loader 0.16.0+ and Fabric API |
-| NeoForge | 26.1.2+ | 26.3+ | 21.1+ |
-| Forge | 64+ | 66+ | 52+ |
-| Java | 25 | 25 | 21 |
-| JEI | optional | optional | optional (a recent JEI 19) |
+| | Minecraft 26.1.2 | Minecraft 26.3 | Minecraft 1.21.1 | Minecraft 1.20.1 |
+| --- | --- | --- | --- | --- |
+| Fabric | Loader 0.19.3+ and Fabric API | Loader 0.19.3+ and Fabric API | Loader 0.16.0+ and Fabric API | Loader 0.14.21+ and Fabric API |
+| NeoForge | 26.1.2+ | 26.3+ | 21.1+ | — |
+| Forge | 64+ | 66+ | 52+ | 47+ |
+| Java | 25 | 25 | 21 | 17 |
+| JEI | optional | optional | optional (a recent JEI 19) | optional (JEI 15) |
 
 **Minecraft 1.12.2** runs on **Forge 14.23.5.2847 or newer** with **Java 8**; JEI 4.16 is optional. Items that came to Minecraft after 1.12 are swapped for the nearest 1.12 ones in recipes and the village labs, and 1.12 has no snowy villages, so there's no snowy lab.
 
-On 1.21.1, blocks and mobs added to Minecraft after that version can't be used from Code Builder, because they don't exist there.
+On 1.21.1 and 1.20.1, blocks and mobs added to Minecraft after that version can't be used from Code Builder, because they don't exist there.
 
 ---
 
 ## Coming soon
-- **Minecraft 1.20.1:** a port to 1.20.1 is in the works.
 - **Create addon:** an addon that connects Education Edition with Create is in the works.
 
 Keep an eye on this page for updates.

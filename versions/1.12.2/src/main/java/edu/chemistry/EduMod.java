@@ -19,7 +19,7 @@ import org.apache.logging.log4j.Logger;
     dependencies = "required-after:forge@[14.23.5.2847,);after:jei@[4.16,)", guiFactory = "edu.chemistry.client.gui.EduGuiFactory")
 public final class EduMod {
     public static final String MOD_ID = "edu";
-    public static final String VERSION = "2.2.2+1.12.2";
+    public static final String VERSION = "2.2.3+1.12.2";
     public static final Logger LOG = LogManager.getLogger("Education Chemistry");
 
     @Mod.Instance(MOD_ID)
