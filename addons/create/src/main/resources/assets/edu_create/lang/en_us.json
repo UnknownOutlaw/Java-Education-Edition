@@ -1,6 +1,0 @@
-{
-  "block.edu_create.mechanical_reducer": "Mechanical Reducer",
-  "block.edu_create.mechanical_reducer.tooltip": "Breaks items and compounds down into their elements, like the Material Reducer. Turn it with a shaft from below or a cogwheel beside it.",
-  "block.edu_create.mechanical_compounder": "Mechanical Compounder",
-  "block.edu_create.mechanical_compounder.tooltip": "Put a compound in the slot on top: it takes in just the elements that compound needs and makes it, like the Compound Creator. Turn it with a shaft from below or a cogwheel beside it."
-}
